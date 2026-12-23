@@ -22,6 +22,14 @@ const CONFIG = {
 //
 // Ejemplo (sacale las // para usarlo):
 const PROYECTOS = [
+  const PROYECTOS = [
+  {
+    nombre: "Tienda online",
+    tipo: "Sitio web",
+    descripcion: "Catálogo con pedidos a panel administrador.",
+    archivos: ["proyectos/tienda-1.png", "proyectos/tienda-2.png"],
+  },
+];
   // {
   //   nombre: "Nombre del proyecto",
   //   tipo: "Sitio web",
