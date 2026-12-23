@@ -40,7 +40,7 @@ const PROYECTOS = [
     nombre: "Tienda online",
     tipo: "Sitio web",
     descripcion: "Catálogo con pedidos a panel administrador.",
-    archivos: ["proyectos/tienda-5.png", "proyectos/tienda-6.png"],
+    archivos: ["proyectos/tienda-5.png",
     link: "",
   },
 ];
