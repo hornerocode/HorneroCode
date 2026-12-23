@@ -9,7 +9,7 @@ const CONFIG = {
 
   // Cuando tengas el Gmail y las redes, ponelos acá.
   // Lo que quede vacío no se muestra.
-  email: "",
+  email: "hornerocode@gmail.com",
   instagram: "",   // link completo (https://...)
   linkedin: "",
   github: "",
@@ -22,7 +22,6 @@ const CONFIG = {
 //
 // Ejemplo (sacale las // para usarlo):
 const PROYECTOS = [
-  const PROYECTOS = [
   {
     nombre: "Tienda online",
     tipo: "Sitio web",
