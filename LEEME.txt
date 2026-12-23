@@ -1,0 +1,10 @@
+HorneroCode - sitio web
+
+1. WhatsApp, email y redes: editar config.js
+2. Proyectos: copiar capturas y videos en /proyectos y cargarlos en config.js
+3. Probar: abrir index.html en el navegador
+4. Publicar en Vercel: subir esta carpeta a un repositorio de GitHub e importarlo
+   en vercel.com (Framework Preset: Other, sin comando de build).
+   Luego, en Settings > Domains, agregar tu dominio.
+
+Conviene que los videos sean cortos y livianos para que la página cargue rápido.

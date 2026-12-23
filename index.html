@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HorneroCode | Sitios web, aplicaciones y software a medida</title>
+  <meta name="description" content="Desarrollo de sitios web, aplicaciones web y software a medida para emprendimientos, comercios y empresas.">
+  <link rel="icon" href="assets/icono.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <a href="#inicio" class="marca"><img src="assets/nombre.png" alt="HorneroCode"></a>
+    <nav>
+      <a href="#servicios">Servicios</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div>
+        <h1>Construimos tu web como el hornero su nido: <em>bien hecha y para durar.</em></h1>
+        <p>Sitios web, aplicaciones web y software a medida para emprendimientos, comercios y empresas de cualquier tamaño.</p>
+        <a class="boton" href="#contacto">Contanos tu idea</a>
+        <a class="boton linea" href="#proyectos">Ver proyectos</a>
+      </div>
+      <img src="assets/ave.png" alt="Logo de HorneroCode: un hornero entre símbolos de código">
+    </section>
+
+    <section id="servicios">
+      <h2>Qué hacemos</h2>
+      <div class="servicios">
+        <article><span>&lt;web/&gt;</span><h3>Sitios web</h3><p>Páginas para mostrar tu negocio, que se ven bien en celular y computadora: institucionales, catálogos y landing pages.</p></article>
+        <article><span>&lt;app/&gt;</span><h3>Aplicaciones web</h3><p>Sistemas que se usan desde el navegador: turnos, pedidos, paneles de administración y gestión de clientes.</p></article>
+        <article><span>&lt;dev/&gt;</span><h3>Software a medida</h3><p>Herramientas pensadas para tu forma de trabajar, para ordenar y automatizar tareas repetitivas.</p></article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Cómo trabajamos</h2>
+      <ol class="pasos">
+        <li><h3>Charlamos</h3><p>Nos contás qué necesitás y para qué.</p></li>
+        <li><h3>Proponemos</h3><p>Definimos alcance, plazos y presupuesto.</p></li>
+        <li><h3>Construimos</h3><p>Ves los avances y pedís ajustes.</p></li>
+        <li><h3>Publicamos</h3><p>Ponemos tu proyecto en línea.</p></li>
+      </ol>
+    </section>
+
+    <section id="proyectos">
+      <h2>Proyectos</h2>
+      <div id="lista" class="proyectos"></div>
+    </section>
+
+    <section id="contacto" class="contacto">
+      <div>
+        <h2>Hablemos de tu proyecto</h2>
+        <p>Completá el formulario y se abre WhatsApp con el mensaje listo para enviar.</p>
+        <ul id="datos"></ul>
+      </div>
+      <form id="form">
+        <label>Nombre<input name="nombre" required autocomplete="name"></label>
+        <label>Empresa o emprendimiento (opcional)<input name="empresa" autocomplete="organization"></label>
+        <label>¿Qué necesitás?
+          <select name="servicio">
+            <option>Sitio web</option><option>Aplicación web</option><option>Software a medida</option><option>Todavía no lo sé</option>
+          </select>
+        </label>
+        <label>Contanos tu idea<textarea name="mensaje" rows="4" required></textarea></label>
+        <button class="boton" type="submit">Enviar por WhatsApp</button>
+        <p id="aviso" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>© <span id="anio"></span> HorneroCode</footer>
+
+  <dialog id="visor"><button aria-label="Cerrar">✕</button><div></div></dialog>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
