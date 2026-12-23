@@ -33,14 +33,14 @@ const PROYECTOS = [
     nombre: "Tienda online",
     tipo: "Sitio web",
     descripcion: "Catálogo con pedidos a wpp.",
-    archivos: ["proyectos/tienda-3.png", "proyectos/tienda-4.png"],
+    archivos: ["proyectos/tienda-3.jpg", "proyectos/tienda-4.jpg"],
     link: "",
   },
   {
     nombre: "Tienda online",
     tipo: "Sitio web",
     descripcion: "Catálogo con pedidos a panel administrador.",
-    archivos: ["proyectos/tienda-5.png"],
+    archivos: ["proyectos/tienda-5.jpg"],
     link: "",
   },
 ];
