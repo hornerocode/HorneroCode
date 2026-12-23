@@ -4,8 +4,8 @@
 const CONFIG = {
   // Tu WhatsApp: solo números, con código de país y de área.
   // Argentina: 549 + código de área sin 0 + número sin 15.
-  // Ejemplo de formato: "549XXXXXXXXXX"
-  whatsapp: "",
+  // Ejemplo de formato: ""
+  whatsapp: "5493874087864",
 
   // Cuando tengas el Gmail y las redes, ponelos acá.
   // Lo que quede vacío no se muestra.
