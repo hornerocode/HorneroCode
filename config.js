@@ -29,6 +29,20 @@ const PROYECTOS = [
     archivos: ["proyectos/tienda-1.png", "proyectos/tienda-2.png"],
     link: "",
   },
+  {
+    nombre: "Tienda online",
+    tipo: "Sitio web",
+    descripcion: "Catálogo con pedidos a wpp.",
+    archivos: ["proyectos/tienda-3.png", "proyectos/tienda-4.png"],
+    link: "",
+  },
+  {
+    nombre: "Tienda online",
+    tipo: "Sitio web",
+    descripcion: "Catálogo con pedidos a panel administrador.",
+    archivos: ["proyectos/tienda-5.png", "proyectos/tienda-6.png"],
+    link: "",
+  },
 ];
   // {
   //   nombre: "Nombre del proyecto",
