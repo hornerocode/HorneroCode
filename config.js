@@ -36,5 +36,4 @@ const PROYECTOS = [
   //   descripcion: "Qué hace y para quién lo hiciste.",
   //   archivos: ["proyectos/captura1.png", "proyectos/demo.mp4"],
   //   link: "",
-  // },
-];
+  // }
