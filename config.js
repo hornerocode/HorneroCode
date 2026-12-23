@@ -27,6 +27,7 @@ const PROYECTOS = [
     tipo: "Sitio web",
     descripcion: "Catálogo con pedidos a panel administrador.",
     archivos: ["proyectos/tienda-1.png", "proyectos/tienda-2.png"],
+    link: "",
   },
 ];
   // {
