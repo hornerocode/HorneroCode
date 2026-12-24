@@ -6,8 +6,12 @@
   <title>HorneroCode | Sitios web, aplicaciones y software a medida</title>
   <meta name="description" content="Desarrollo de sitios web, aplicaciones web y software a medida para emprendimientos, comercios y empresas.">
   <link rel="icon" href="assets/icono.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="HorneroCode | Sitios web, aplicaciones y software a medida">
+  <meta property="og:description" content="Desarrollo de sitios web, aplicaciones web y software a medida para emprendimientos, comercios y empresas.">
+  <link rel="preload" href="assets/fuentes/outfit.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -23,32 +27,47 @@
   <main>
     <section id="inicio" class="hero">
       <div>
-        <h1>Construimos tu web como el hornero su nido: <em>bien hecha y para durar.</em></h1>
+        <h1>Construimos tu web como el hornero su nido: bien hecha y para durar.</h1>
         <p>Sitios web, aplicaciones web y software a medida para emprendimientos, comercios y empresas de cualquier tamaño.</p>
         <a class="boton" href="#contacto">Contanos tu idea</a>
         <a class="boton linea" href="#proyectos">Ver proyectos</a>
       </div>
-      <img src="assets/ave.png" alt="Logo de HorneroCode: un hornero entre símbolos de código">
+      <img src="assets/ave.png" width="800" height="662" alt="Logo de HorneroCode: un hornero entre símbolos de código">
     </section>
 
     <section id="servicios">
       <h2>Qué hacemos</h2>
-      <div class="servicios">
-        <article><span>&lt;web/&gt;</span><h3>Sitios web</h3><p>Páginas para mostrar tu negocio, que se ven bien en celular y computadora: institucionales, catálogos y landing pages.</p></article>
-        <article><span>&lt;app/&gt;</span><h3>Aplicaciones web</h3><p>Sistemas que se usan desde el navegador: turnos, pedidos, paneles de administración y gestión de clientes.</p></article>
-        <article><span>&lt;dev/&gt;</span><h3>Software a medida</h3><p>Herramientas pensadas para tu forma de trabajar, para ordenar y automatizar tareas repetitivas.</p></article>
-      </div>
+      <ul class="servicios">
+        <li>
+          <h3>Sitios web</h3>
+          <div><p class="que">Páginas para mostrar tu negocio, que se ven bien en celular y computadora.</p><p>Institucionales, catálogos y landing pages.</p></div>
+          <a href="#contacto" data-servicio="Sitio web">Consultar<span class="oculto"> por sitios web</span></a>
+        </li>
+        <li>
+          <h3>Aplicaciones web</h3>
+          <div><p class="que">Sistemas que se usan desde el navegador.</p><p>Turnos, pedidos, paneles de administración y gestión de clientes.</p></div>
+          <a href="#contacto" data-servicio="Aplicación web">Consultar<span class="oculto"> por aplicaciones web</span></a>
+        </li>
+        <li>
+          <h3>Software a medida</h3>
+          <div><p class="que">Herramientas pensadas para tu forma de trabajar.</p><p>Para ordenar y automatizar tareas repetitivas.</p></div>
+          <a href="#contacto" data-servicio="Software a medida">Consultar<span class="oculto"> por software a medida</span></a>
+        </li>
+      </ul>
     </section>
 
-    <section>
-      <h2>Cómo trabajamos</h2>
+    <div class="banda">
+    <section aria-labelledby="t-pasos">
+      <h2 id="t-pasos">Cómo trabajamos</h2>
+      <p class="bajada">El hornero levanta su casa de barro por capas. Nosotros construimos la tuya en cuatro etapas.</p>
       <ol class="pasos">
-        <li><h3>Charlamos</h3><p>Nos contás qué necesitás y para qué.</p></li>
-        <li><h3>Proponemos</h3><p>Definimos alcance, plazos y presupuesto.</p></li>
-        <li><h3>Construimos</h3><p>Ves los avances y pedís ajustes.</p></li>
-        <li><h3>Publicamos</h3><p>Ponemos tu proyecto en línea.</p></li>
+        <li><svg viewBox="0 0 200 136" aria-hidden="true"><clipPath id="c1"><path d="M0 92Q50 85 100 92T200 92V136H0Z"/></clipPath><g clip-path="url(#c1)"><path class="barro" d="M46 110C40 62 66 24 102 24s62 38 56 86Z"/><path class="veta" d="M52 96q14 5 27 0t28 1 28-2M50 78q15 4 29-1t30 2 40-3M56 60q14 5 28 0t30 1 30-1M66 44q13 4 25 0t28 1 20 0"/></g><path class="rama" d="M8 118C60 110 140 112 192 104M150 108l26 16"/></svg><h3>Charlamos</h3><p>Nos contás qué necesitás y para qué.</p></li>
+        <li><svg viewBox="0 0 200 136" aria-hidden="true"><clipPath id="c2"><path d="M0 68Q50 61 100 68T200 68V136H0Z"/></clipPath><g clip-path="url(#c2)"><path class="barro" d="M46 110C40 62 66 24 102 24s62 38 56 86Z"/><path class="veta" d="M52 96q14 5 27 0t28 1 28-2M50 78q15 4 29-1t30 2 40-3M56 60q14 5 28 0t30 1 30-1M66 44q13 4 25 0t28 1 20 0"/></g><path class="rama" d="M8 118C60 110 140 112 192 104M150 108l26 16"/></svg><h3>Proponemos</h3><p>Definimos alcance, plazos y presupuesto.</p></li>
+        <li><svg viewBox="0 0 200 136" aria-hidden="true"><clipPath id="c3"><path d="M0 42Q50 35 100 42T200 42V136H0Z"/></clipPath><g clip-path="url(#c3)"><path class="barro" d="M46 110C40 62 66 24 102 24s62 38 56 86Z"/><path class="veta" d="M52 96q14 5 27 0t28 1 28-2M50 78q15 4 29-1t30 2 40-3M56 60q14 5 28 0t30 1 30-1M66 44q13 4 25 0t28 1 20 0"/></g><path class="rama" d="M8 118C60 110 140 112 192 104M150 108l26 16"/></svg><h3>Construimos</h3><p>Ves los avances y pedís ajustes.</p></li>
+        <li><svg viewBox="0 0 200 136" aria-hidden="true"><clipPath id="c4"><path d="M0 0Q50 0 100 0T200 0V136H0Z"/></clipPath><g clip-path="url(#c4)"><path class="barro" d="M46 110C40 62 66 24 102 24s62 38 56 86Z"/><path class="veta" d="M52 96q14 5 27 0t28 1 28-2M50 78q15 4 29-1t30 2 40-3M56 60q14 5 28 0t30 1 30-1M66 44q13 4 25 0t28 1 20 0"/><path class="boca" d="M112 108C104 82 112 62 128 60c12 12 17 30 15 48Z"/></g><path class="rama" d="M8 118C60 110 140 112 192 104M150 108l26 16"/></svg><h3>Publicamos</h3><p>Ponemos tu proyecto en línea.</p></li>
       </ol>
     </section>
+    </div>
 
     <section id="proyectos">
       <h2>Proyectos</h2>
