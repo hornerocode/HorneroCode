@@ -6,7 +6,8 @@ const lista = $("#lista");
 const visor = $("#visor");
 
 if (!PROYECTOS.length) {
-  lista.append(el("p", { className: "vacio", textContent: "Muy pronto vas a ver acá nuestros proyectos." }));
+  lista.append(el("p", { className: "vacio", textContent: "Muy pronto vas a ver acá nuestros proyectos. " }));
+  lista.firstChild.append(el("a", { href: "#contacto", textContent: "Contanos el tuyo" }));
 }
 
 PROYECTOS.forEach((p) => {
@@ -30,12 +31,18 @@ PROYECTOS.forEach((p) => {
     el("h3", { textContent: p.nombre }),
     el("p", { textContent: p.descripcion || "" })
   );
-  if ((p.archivos || []).length > 1) card.append(el("p", { textContent: "Deslizá para ver más →" }));
+  if ((p.archivos || []).length > 1) card.append(el("p", { textContent: "Deslizá para ver más" }));
   if (p.link) card.append(el("a", { href: p.link, target: "_blank", rel: "noopener", className: "boton linea", textContent: "Visitar" }));
   lista.append(card);
 });
 
 visor.querySelector("button").onclick = () => visor.close();
+visor.onclick = (e) => { if (e.target === visor) visor.close(); };
+
+// "Consultar" deja el servicio elegido en el formulario
+document.querySelectorAll("[data-servicio]").forEach((a) => {
+  a.addEventListener("click", () => { $("#form").elements.servicio.value = a.dataset.servicio; });
+});
 
 // Datos de contacto
 const enlaces = [
