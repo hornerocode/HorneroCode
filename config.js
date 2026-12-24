@@ -4,12 +4,12 @@
 const CONFIG = {
   // Tu WhatsApp: solo números, con código de país y de área.
   // Argentina: 549 + código de área sin 0 + número sin 15.
-  // Ejemplo de formato: ""
-  whatsapp: "5493874087864",
+  // Ejemplo de formato: "549XXXXXXXXXX"
+  whatsapp: "",
 
   // Cuando tengas el Gmail y las redes, ponelos acá.
   // Lo que quede vacío no se muestra.
-  email: "hornerocode@gmail.com",
+  email: "",
   instagram: "",   // link completo (https://...)
   linkedin: "",
   github: "",
@@ -50,4 +50,5 @@ const PROYECTOS = [
   //   descripcion: "Qué hace y para quién lo hiciste.",
   //   archivos: ["proyectos/captura1.png", "proyectos/demo.mp4"],
   //   link: "",
-  // }
+  // },
+];
